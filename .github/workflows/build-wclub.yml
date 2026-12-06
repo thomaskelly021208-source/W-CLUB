@@ -47,4 +47,4 @@ jobs:
           name: W-Club-Android-APK
           path: ${{ runner.temp }}/wclub-source/WClub/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 60
